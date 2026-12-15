@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import './App.css'
 
 const data = {
-  name: 'Robert Gisa',
+  name: 'Robert NTIVUGURUZWA',
   role: 'Information Systems Student & Web Developer',
   intro:
     'Final-year Information Systems Management student at UNILAK. I build practical web applications with React, PHP and MySQL, and I am looking for an opportunity to grow as a developer.',
@@ -103,9 +103,11 @@ export default function App() {
     <>
       {/* ---------- NAVBAR ---------- */}
       <nav className={`nav ${scrolled ? 'scrolled' : ''}`}>
-        <a href="#home" className="brand">
-          RG<span>.</span>
-        </a>
+        
+<a href="/" className="logo">
+  <img src="/nr-logo.png" alt="NR - Ntivuguruzwa Robert" />
+</a>
+
         <ul className={menu ? 'open' : ''}>
           {links.map(([id, label]) => (
             <li key={id}>
